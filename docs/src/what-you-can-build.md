@@ -31,13 +31,13 @@ For any of these constructions, deadlines do not ensure observation or inclusion
 
 [Settlement between providers on M0](between-providers.md), [Contracts on Bitcoin facts](bitcoin-facts.md), and [BTC/M0 settlement in one hop](settlement.md).
 
-[pOBJ]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#obj3-anciens-types-refusés-et-numéros-réservés
-[pR2P]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#r2p-r2-pivot--durée-de-vie-minimale-réelle-des-contrats-enfants
-[pBTC]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#btc-faits-bitcoin-applicatifs
-[pSCR1]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#scr1-socle-actif-au-genesis
-[pSCR5]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#scr5-ctv
-[pSCR7]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#scr7-btcstate
-[pPUB]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#pub-publications-obligatoires
-[pSCR2]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#scr2-échéances-absolues-en-créneaux-n-cltv
-[pSCR3]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#scr3-délais-relatifs-en-liens-n-csv
-[pSCR4]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#scr4-limites-publiées-des-délais
+[pOBJ]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#obj3-anciens-types-refusés-et-numéros-réservés
+[pR2P]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#r2p-r2-pivot--durée-de-vie-minimale-réelle-des-contrats-enfants
+[pBTC]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#btc-faits-bitcoin-applicatifs
+[pSCR1]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#scr1-socle-actif-au-genesis
+[pSCR5]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#scr5-ctv
+[pSCR7]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#scr7-btcstate
+[pPUB]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#pub-publications-obligatoires
+[pSCR2]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#scr2-échéances-absolues-en-créneaux-n-cltv
+[pSCR3]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#scr3-délais-relatifs-en-liens-n-csv
+[pSCR4]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#scr4-limites-publiées-des-délais

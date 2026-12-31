@@ -29,12 +29,12 @@ Covenants constrain the BATHRON side of an agreement. They never command a Bitco
 
 [Contracts on Bitcoin facts](bitcoin-facts.md), [Covenants and timelocks](covenants.md), and [Depth and statuses](depth.md).
 
-[p131]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#131-contrat
-[p132]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#132-création-objet-0004
-[p133]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#133-paiement
-[p134]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#134-résolution
-[p135]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#135-discipline-du-payeur-politique-client
-[p136]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#136-rollback
-[pPUB]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#pub-publications-obligatoires
-[pSCR5]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#scr5-ctv
-[np]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/spec/N-SPEC-v0.7.md#préambule
+[p131]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#131-contrat
+[p132]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#132-création-objet-0004
+[p133]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#133-paiement
+[p134]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#134-résolution
+[p135]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#135-discipline-du-payeur-politique-client
+[p136]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#136-rollback
+[pPUB]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#pub-publications-obligatoires
+[pSCR5]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#scr5-ctv
+[np]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/spec/N-SPEC-v0.7.md#préambule

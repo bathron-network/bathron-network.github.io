@@ -1,21 +1,21 @@
 # Known limitations
 
-> **Sources:** [Network status](status.md), [n-spec public README][nsreadme], [WHY-N §1][w1], [§4][w4], [§9][w9], [N-SPEC v0.7 §14.2][n142], [§15.8][n158], [§12.11][n1211], and [APP-SPEC v1 draft status][appstatus].
-> This page records the current limits and the conditions still to be met.
+> **Sources:** [Project status and evidence](https://github.com/bathron-network/n-spec#project-status), [n-spec public README][nsreadme], [WHY-N §1][w1], [§4][w4], [§9][w9], [N-SPEC v0.7 §14.2][n142], [§15.8][n158], [§12.11][n1211], and [APP-SPEC v1 draft status][appstatus].
+> This page explains the limits of the cited specification revision; current project status is maintained on GitHub.
 
 ## Network and implementation
 
-No public network runs today. The DMM public testnet was shut down on 5 October 2026. A network using N is under construction, with no announced date. [Network status](status.md) is the canonical record of network availability.
+For network availability, implementation status and published releases, read [project status and evidence](https://github.com/bathron-network/n-spec#project-status).
 
-There is no public implementation of N. The public Core repository contains legacy DMM software; it does not implement the N specification. [n-spec public README][nsreadme]
+The [project introduction](https://github.com/bathron-network/n-spec) identifies the public repositories and their roles.
 
 ## Application and qualification
 
-APP-SPEC v1 is a draft. Gate RA has not been passed, and it authorises no genesis. Byte-level formats and independent generator vectors are still due; reserved or unpublished provisions are not available implementation rules. [APP-SPEC v1 draft status][appstatus]; [application identifier reservations][pid]
+The cited APP-SPEC revision is a draft and authorises no genesis. Reserved or unpublished provisions are not available implementation rules. Read its stated scope before using an application rule. [APP-SPEC v1 draft status][appstatus]; [application identifier reservations][pid]
 
-Qualification remains open under QR-1…QR-10. These requirements cover real-client measurements, delay assumptions, analytical bounds and proof composition, model exploration, delivery checks, Bitcoin seed grinding, recovery, anchor compatibility and client profiles. The published architecture is a candidate, not a qualified system. [WHY-N §9][w9]
+The cited specification distinguishes architectural freeze from qualification. Its qualification requirements define the evidence needed to assess the implementation and its assumptions. [WHY-N §9][w9] Current decisions and supporting evidence belong in [project status](https://github.com/bathron-network/n-spec#project-status).
 
-No external audit has been completed. Independent human review is still needed; an external audit is a precondition before any public network carries value. See [How this project is built](how-this-project-is-built.md).
+Internal tests and AI-model reviews do not constitute an external audit. Read [project status and evidence](https://github.com/bathron-network/n-spec#project-status) for audit reports and the applicable review gates.
 
 ## Initial production and exposure
 
@@ -35,20 +35,20 @@ The normative N specification is in French. These English pages explain it; they
 
 [Network status](status.md), [How this project is built](how-this-project-is-built.md), [Where trust lives](trust.md), and [Depth and statuses](depth.md).
 
-[w1]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/docs/WHY-N.md#1-what-was-abandoned-and-why
+[w1]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/docs/WHY-N.md#1-what-was-abandoned-and-why
 
-[w4]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/docs/WHY-N.md#4-weak-subjectivity
+[w4]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/docs/WHY-N.md#4-weak-subjectivity
 
-[w9]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/docs/WHY-N.md#9-qualification-reserves-qr-1--qr-10
+[w9]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/docs/WHY-N.md#9-qualification-reserves-qr-1--qr-10
 
-[n142]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/spec/N-SPEC-v0.7.md#142-livraison
+[n142]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/spec/N-SPEC-v0.7.md#142-livraison
 
-[n158]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/spec/N-SPEC-v0.7.md#158-exposition
+[n158]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/spec/N-SPEC-v0.7.md#158-exposition
 
-[n1211]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/spec/N-SPEC-v0.7.md#1211-politique-release
+[n1211]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/spec/N-SPEC-v0.7.md#1211-politique-release
 
-[nsreadme]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/README.md
+[nsreadme]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/README.md
 
-[appstatus]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#statut-et-portée
+[appstatus]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#statut-et-portée
 
-[pid]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#id-identifiant-applicatif-application_spec_id
+[pid]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#id-identifiant-applicatif-application_spec_id

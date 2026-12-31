@@ -6,18 +6,15 @@ This guide applies to the documentation, homepage, metadata and image text. Expl
 
 ## Sources and scope
 
-PUB-1 adds two factual transparency pages: Known limitations and How this project is built.
-They use a **Sources** block, separating public specification evidence from project-owner statements.
-Known limitations may summarise the canonical network status, the dated shutdown, open qualification
-in WHY-N §9, and the bootstrap signature threshold. How this project is built may identify the AI
-models used and the commitment to publish bootstrap key holders. The homepage adds only the requested
-network-status sentence and links beneath the hero buttons, using an existing CSS class.
-Exact-line and exact-sentence exceptions in the check lists document these narrow permissions;
-the general vocabulary and confidentiality rules still apply elsewhere.
+Known limitations explains the scope of the pinned specification.
+How this project is built describes the working method and publication policy.
+Both use a **Sources** block. Current project and network information belongs
+in n-spec/STATUS.md, reached through the project introduction on GitHub.
+The homepage and documentation link there without copying its contents.
 
-1. **Keep each source in its role.** N-SPEC defines engine rules. The application specification defines its application scope. Network status belongs to the canonical Status page. Documentation explains the sources through conceptual summaries with section references. Do not duplicate parameter values, depth tables, measurements, qualification results, dates or network conditions.
+1. **Keep each source in its role.** N-SPEC defines engine rules. The application specification defines its application scope. Current project and network status belongs to n-spec/STATUS.md. Documentation explains the sources through conceptual summaries with section references. Do not duplicate parameter values, depth tables, measurements, qualification results, dates or network conditions.
 2. **Identify the source at the top.** Each explanatory page starts with the source block below. Use a single pinned revision of n-spec for every normative link. That revision must contain all cited documents. An unresolved reference or an absent public source prevents publication.
-3. **Link to Network status.** The documentation theme, homepage and repository entry points link to the canonical page. Do not repeat its contents in prose, metadata or images. Do not add another status paragraph to individual documentation pages.
+3. **Link to project status.** Use https://github.com/bathron-network/n-spec#project-status for current information. The README links to STATUS.md. Keep the site's status page only as a navigation relay for existing URLs. Do not copy progress, availability or audit-status statements into the site.
 4. **Write in the present tense.** Describe the documented rules and their boundaries. Keep schedules, release plans and development announcements out of these pages.
 5. **Give each concept a home.** Explain production in Producers and tickets, chain selection in The N engine, delivery depth in Depth and statuses, burns in Burns, and service responsibilities in Who does what. Other pages summarize and link.
 6. **Stay within public source scope.** Cite N-SPEC v0.7, WHY-N §§1–8 and ATTACKS for the engine and its boundaries. For Capabilities, cite the adopted parts of APP-SPEC v1 draft §BTC, §SCR, §13, §R2P, §OBJ.3 rule OBJ-10 and §PUB, as well as §0.3 rule GEN-5; retain §0.4 and §ID rule ID-1. Burns may also cite §IMP.1, §IMP.4 and §OBJ.2 for eligible import and existing M0 transfers. Cite the precise subsection where one exists. Explain reserved details as reserved, never as available functionality; difficulty markets are compatible by design (header facts verified by each node, plus covenants), without an oracle, and the exact difficulty query format is not yet published (BTCSTATE-3). Present recursive covenants and DLCs as outside the documented baseline, with the SCR-2/CTV-1 basis explicit. Every construction is a third-party example that distinguishes protocol primitives from builder responsibilities. The word “oracle” is permitted only to explain a dependency external to the protocol, chosen by a builder; it must never describe Bitcoin evidence verification. The homepage keeps its presentation: source comments cite the corrected agreement, and its links lead to the explanatory pages.
@@ -121,35 +118,35 @@ Check entire sentences and their context. Negative statements about consensus me
 
 Read every quantity, including quantities written in words and values without units. Section numbers, versions and page numbering identify references; they are not parameters. The singular producer per slot and the qualitative possibility of waiting hours explain the model. They do not authorize copying slot durations, burn amounts, maturities, depths or performance claims. The sole additional exception is PUB-2’s approximate two-to-four-hour scale on the settlement page, explicitly sourced and never presented as a deadline.
 
-Check all visible text, metadata, source links, internal links, captions and alternative text. Match the page title and social title exactly to the homepage hero. Use the same approved description in page and social metadata. Keep the Network status link as navigation, without an accompanying network-state claim.
+Check all visible text, metadata, source links, internal links, captions and alternative text. Match the page title and social title exactly to the homepage hero. Use the same approved description in page and social metadata. Keep the Project status link as navigation, without an accompanying project-state or network-state claim.
 
-[n18]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/spec/N-SPEC-v0.7.md#18-limites
-[attacks]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/docs/ATTACKS.md
-[p04]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#04-vocabulaire-et-identifiants-gelés
-[n49]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/spec/N-SPEC-v0.7.md#49-burn-m0-v3
-[n41]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/spec/N-SPEC-v0.7.md#41-identité
-[n46]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/spec/N-SPEC-v0.7.md#46-new-et-add
-[n71]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/spec/N-SPEC-v0.7.md#71-tirage
-[n14]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/spec/N-SPEC-v0.7.md#14-invariants
-[pR2P]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#r2p-r2-pivot--durée-de-vie-minimale-réelle-des-contrats-enfants
-[w7]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/docs/WHY-N.md#7-why-sps-and-lps-choose-their-own-depth
-[n145]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/spec/N-SPEC-v0.7.md#145-statuts-applicatifs
-[n173]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/spec/N-SPEC-v0.7.md#173-table-kε-du-domaine
-[w3]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/docs/WHY-N.md#3-the-property-split
-[n84]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/spec/N-SPEC-v0.7.md#84-repère-bitcoin
-[n121]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/spec/N-SPEC-v0.7.md#121-nature-de-h1
-[n1214]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/spec/N-SPEC-v0.7.md#1214-récupération-exceptionnelle
-[w2]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/docs/WHY-N.md#2-why-n-exists
-[n101]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/spec/N-SPEC-v0.7.md#101-preuve-déquivoque
-[n103]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/spec/N-SPEC-v0.7.md#103-ban
-[n53]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/spec/N-SPEC-v0.7.md#53-registre-actif
-[n54]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/spec/N-SPEC-v0.7.md#54-graine
-[n176]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/spec/N-SPEC-v0.7.md#176-comportement-hors-domaine
-[n144]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/spec/N-SPEC-v0.7.md#144-suspensions-sans-attaque
-[w8]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/docs/WHY-N.md#8-what-n-guarantees-under-h_n-and-what-it-does-not
-[np]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/spec/N-SPEC-v0.7.md#préambule
-[p13]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#13-règlement-btcm0-à-un-saut
-[pID]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#id-identifiant-applicatif-application_spec_id
-[pIMP1]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#imp1-source-unique
-[pIMP4]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#imp4-matérialisation
-[pOBJ2]: https://github.com/bathron-network/n-spec/blob/4cfcb8dfcc794a8b25e132a001104ed2a389e4f9/app/APP-SPEC-v1-draft.md#obj2-transaction-applicative-application_transaction
+[n18]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/spec/N-SPEC-v0.7.md#18-limites
+[attacks]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/docs/ATTACKS.md
+[p04]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#04-vocabulaire-et-identifiants-gelés
+[n49]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/spec/N-SPEC-v0.7.md#49-burn-m0-v3
+[n41]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/spec/N-SPEC-v0.7.md#41-identité
+[n46]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/spec/N-SPEC-v0.7.md#46-new-et-add
+[n71]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/spec/N-SPEC-v0.7.md#71-tirage
+[n14]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/spec/N-SPEC-v0.7.md#14-invariants
+[pR2P]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#r2p-r2-pivot--durée-de-vie-minimale-réelle-des-contrats-enfants
+[w7]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/docs/WHY-N.md#7-why-sps-and-lps-choose-their-own-depth
+[n145]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/spec/N-SPEC-v0.7.md#145-statuts-applicatifs
+[n173]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/spec/N-SPEC-v0.7.md#173-table-kε-du-domaine
+[w3]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/docs/WHY-N.md#3-the-property-split
+[n84]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/spec/N-SPEC-v0.7.md#84-repère-bitcoin
+[n121]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/spec/N-SPEC-v0.7.md#121-nature-de-h1
+[n1214]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/spec/N-SPEC-v0.7.md#1214-récupération-exceptionnelle
+[w2]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/docs/WHY-N.md#2-why-n-exists
+[n101]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/spec/N-SPEC-v0.7.md#101-preuve-déquivoque
+[n103]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/spec/N-SPEC-v0.7.md#103-ban
+[n53]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/spec/N-SPEC-v0.7.md#53-registre-actif
+[n54]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/spec/N-SPEC-v0.7.md#54-graine
+[n176]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/spec/N-SPEC-v0.7.md#176-comportement-hors-domaine
+[n144]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/spec/N-SPEC-v0.7.md#144-suspensions-sans-attaque
+[w8]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/docs/WHY-N.md#8-what-n-guarantees-under-h_n-and-what-it-does-not
+[np]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/spec/N-SPEC-v0.7.md#préambule
+[p13]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#13-règlement-btcm0-à-un-saut
+[pID]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#id-identifiant-applicatif-application_spec_id
+[pIMP1]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#imp1-source-unique
+[pIMP4]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#imp4-matérialisation
+[pOBJ2]: https://github.com/bathron-network/n-spec/blob/eeef958381eaea23d7baf9d75fdb2a60c227f176/app/APP-SPEC-v1-draft.md#obj2-transaction-applicative-application_transaction
